@@ -1,0 +1,52 @@
+{
+  "data_source": "tencent_https",
+  "signal_date": "2026-11-27",
+  "generated_at": "2026-12-15T18:51:27.343758+08:00",
+  "signals": [
+    {
+      "code": "sz.000523",
+      "name": "红棉股份",
+      "strategy": "WEEK_262B_V1",
+      "signal_date": "2026-11-27",
+      "previous_week_close": 2.58,
+      "week_open": 2.51,
+      "week_close": 2.74,
+      "week_gain_pct": 6.2015503875969,
+      "week_body_gain_pct": 9.163346613545817
+    },
+    {
+      "code": "sz.002041",
+      "name": "登海种业",
+      "strategy": "WEEK_262B_V1",
+      "signal_date": "2026-11-27",
+      "previous_week_close": 7.93,
+      "week_open": 7.85,
+      "week_close": 8.44,
+      "week_gain_pct": 6.431273644388399,
+      "week_body_gain_pct": 7.515923566878981
+    },
+    {
+      "code": "sz.002251",
+      "name": "步步高",
+      "strategy": "WEEK_262B_V1",
+      "signal_date": "2026-11-27",
+      "previous_week_close": 2.87,
+      "week_open": 2.81,
+      "week_close": 3.14,
+      "week_gain_pct": 9.40766550522648,
+      "week_body_gain_pct": 11.743772241992882
+    }
+  ],
+  "count": 3,
+  "universe_count": 3053,
+  "rule": "WEEK_262B_V1",
+  "parameters": {
+    "strategy": "WEEK_262B_V1",
+    "week_gain_min_exclusive": 4,
+    "week_gain_max_inclusive": 12,
+    "opening_gap_min_inclusive": 0,
+    "opening_gap_max_inclusive": 4,
+    "capital": 200000,
+    "exit_sessions": 2
+  }
+}
