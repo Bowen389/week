@@ -1,0 +1,30 @@
+{
+  "data_source": "tencent_https",
+  "signal_date": "2026-11-20",
+  "generated_at": "2026-12-15T15:46:10.776044+08:00",
+  "signals": [
+    {
+      "code": "sh.600350",
+      "name": "山东高速",
+      "strategy": "WEEK_262B_V1",
+      "signal_date": "2026-11-20",
+      "previous_week_close": 11.22,
+      "week_open": 11.15,
+      "week_close": 11.9,
+      "week_gain_pct": 6.0606060606060606,
+      "week_body_gain_pct": 6.726457399103139
+    }
+  ],
+  "count": 1,
+  "universe_count": 3053,
+  "rule": "WEEK_262B_V1",
+  "parameters": {
+    "strategy": "WEEK_262B_V1",
+    "week_gain_min_exclusive": 4,
+    "week_gain_max_inclusive": 12,
+    "opening_gap_min_inclusive": 0,
+    "opening_gap_max_inclusive": 4,
+    "capital": 200000,
+    "exit_sessions": 2
+  }
+}
