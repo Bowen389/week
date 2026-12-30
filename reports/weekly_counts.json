@@ -19,5 +19,47 @@
     "strategy": "WEEK_262B_V1",
     "opening_matches": 0,
     "buys": 0
+  },
+  {
+    "date": "2026-11-20",
+    "count": 1,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 0,
+    "buys": 0
+  },
+  {
+    "date": "2026-11-27",
+    "count": 3,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 0,
+    "buys": 0
+  },
+  {
+    "date": "2026-12-04",
+    "count": 0,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 0,
+    "buys": 0
+  },
+  {
+    "date": "2026-12-11",
+    "count": 43,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 25,
+    "buys": 25
+  },
+  {
+    "date": "2026-12-18",
+    "count": 0,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 0,
+    "buys": 0
+  },
+  {
+    "date": "2026-12-25",
+    "count": 0,
+    "strategy": "WEEK_262B_V1",
+    "opening_matches": 0,
+    "buys": 0
   }
 ]

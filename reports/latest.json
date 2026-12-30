@@ -10,10 +10,10 @@
     "capital": 200000,
     "exit_sessions": 2
   },
-  "checked_at": "2026-11-20T05:38:02.659528+08:00",
-  "cash": 197315.27169999998,
+  "checked_at": "2026-12-31T04:16:45.331037+08:00",
+  "cash": 193968.77119999996,
   "positions": [],
-  "last_day": "2026-11-19",
+  "last_day": "2026-12-30",
   "mode": "EOD_DAILY_BAR_PAPER_NOT_LIVE",
   "weekly_counts": [
     {
@@ -32,6 +32,48 @@
     },
     {
       "date": "2026-11-13",
+      "count": 0,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 0,
+      "buys": 0
+    },
+    {
+      "date": "2026-11-20",
+      "count": 1,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 0,
+      "buys": 0
+    },
+    {
+      "date": "2026-11-27",
+      "count": 3,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 0,
+      "buys": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 0,
+      "buys": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 43,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 25,
+      "buys": 25
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0,
+      "strategy": "WEEK_262B_V1",
+      "opening_matches": 0,
+      "buys": 0
+    },
+    {
+      "date": "2026-12-25",
       "count": 0,
       "strategy": "WEEK_262B_V1",
       "opening_matches": 0,
